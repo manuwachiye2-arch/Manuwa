@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel W | Freelancer Portfolio</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; background:#f4f4f4; color:#333;}
+        header {background:#1E90FF; color:#fff; padding:25px 10px; text-align:center;}
+        header h1 {margin:0; font-size:2.5em;}
+        header p {margin-top:8px; font-size:1.1em;}
+        nav {background:#333;}
+        nav ul {display:flex; justify-content:center; list-style:none; padding:0; margin:0; flex-wrap:wrap;}
+        nav ul li {margin:5px 15px;}
+        nav ul li a {color:#fff; text-decoration:none; padding:10px 0; display:block;}
+        nav ul li a:hover {color:#1E90FF;}
+        section {padding:50px 15px; max-width:1000px; margin:25px auto; background:#fff; border-radius:10px; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+        h2 {text-align:center; color:#1E90FF; margin-bottom:30px;}
+        .skills, .projects {display:flex; gap:20px; flex-wrap:wrap; justify-content:center;}
+        .skill, .project {background:#f0f0f0; padding:20px; flex:1 1 250px; border-radius:8px; text-align:center;}
+        .project img {width:100%; height:150px; object-fit:cover; border-radius:5px; margin-bottom:15px;}
+        .btn {display:inline-block; padding:12px 25px; margin-top:15px; background:#1E90FF; color:#fff; border-radius:8px; text-decoration:none;}
+        .btn:hover {background:#0b63c9;}
+        footer {text-align:center; padding:20px; background:#333; color:#fff;}
+        .contact-link {color:#1E90FF; text-decoration:none;}
+        .contact-link:hover {text-decoration:underline;}
+        .whatsapp-btn {position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; padding:14px 18px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 4px 10px rgba(0,0,0,0.3);}
+        .whatsapp-btn:hover {background:#1ebe5b;}
+        @media (max-width:768px){.skills,.projects{flex-direction:column;}}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Manuel W</h1>
+    <p>Freelancer | Web & Digital Solutions</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I’m Manuel W, a freelancer specializing in web development, data handling,
+        and digital solutions. I focus on clean, responsive designs and reliable systems
+        that help individuals and businesses grow.
+    </p>
+    <a href="ManuelW_CV.pdf" class="btn" download>Download CV</a>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, Responsive Design</p>
+        </div>
+        <div class="skill">
+            <h3>Graphic Design</h3>
+            <p>Canva, Photoshop, Branding</p>
+        </div>
+        <div class="skill">
+            <h3>Data & IT</h3>
+            <p>Data Entry, Health Records, IT Support</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <img src="portfolio-website.jpg" alt="Portfolio Website">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio website.</p>
+        </div>
+
+        <div class="project">
+            <img src="data-system.jpg" alt="Data System Project">
+            <h3>Data Management System</h3>
+            <p>Health records organization project.</p>
+        </div>
+
+        <div class="project">
+            <img src="graphic-design.jpg" alt="Graphic Design Project">
+            <h3>Graphic Design</h3>
+            <p>Creative branding and poster designs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email:
+        <a href="mailto:manuwachiye2@gmail.com" class="contact-link">manuwachiye2@gmail.com</a>
+    </p>
+    <p>Phone: +254742658464</p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/manu-wachiye-mw026" class="contact-link" target="_blank">
+           www.linkedin.com/in/manu-wachiye-mw026
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Manuel W. All rights reserved.</p>
+</footer>
+
+<a class="whatsapp-btn" 
+   href="https://wa.me/254742658464?text=Hi%20Manuel,%20I%E2%80%99m%20interested%20in%20your%20services" 
+   target="_blank">
+   WhatsApp Me
+</a>
+
+</body>
+</html>
